@@ -2,7 +2,7 @@
 
 Kompyuter ta'mirlash ustasi rolida 3D simulyator (demo): qurilmani ochish, nosozlikni topish va tuzatish.
 
-**Ilovani ochish:** https://eduhakimov.github.io/kompyuter-ustasi-3d/
+**Ilovani ochish:** https://eduhakimov.uz/kompyuter-ustasi-3d/
 
 Bitta HTML fayldan iborat: o'rnatish va server talab qilinmaydi, brauzerda ishlaydi.
 
